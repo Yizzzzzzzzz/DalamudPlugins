@@ -34,5 +34,22 @@
     "RepoUrl": "https://github.com/Yizzzzzzzzz/DalamudPlugins",
     "DownloadLinkInstall": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/huntpull-v1.0.2.0/HuntPull.zip",
     "DownloadLinkUpdate": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/huntpull-v1.0.2.0/HuntPull.zip"
+  },
+  {
+    "Name": "TodoList",
+    "InternalName": "TodoList",
+    "Author": "TodoList",
+    "Punchline": "输入 /todo 打开游戏内的待办清单。",
+    "Description": "输入 /todo 打开或收起待办清单。可以添加、编辑、删除和勾选待办，清单自动保存到本地。",
+    "AssemblyVersion": "1.0.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Tags": [
+      "待办",
+      "清单"
+    ],
+    "RepoUrl": "https://github.com/Yizzzzzzzzz/DalamudPlugins",
+    "DownloadLinkInstall": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/todolist-v1.0.0.0/TodoList.zip",
+    "DownloadLinkUpdate": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/todolist-v1.0.0.0/TodoList.zip"
   }
 ]

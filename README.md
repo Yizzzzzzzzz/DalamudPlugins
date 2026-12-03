@@ -4,6 +4,7 @@
 
 - **EnemyGuard** 在水晶冲突的敌方列表显示防御图标及剩余冷却秒数。
 - **HuntPull** 在焦点怪物开战时播报「已开怪」。输入 `/huntpull test` 可用 Windows 简体中文语音试听。
+- **TodoList** 提供游戏内待办清单。输入 `/todo` 打开或收起。
 
 ## 安装
 
