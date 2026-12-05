@@ -21,9 +21,9 @@
     "Name": "HuntPull",
     "InternalName": "HuntPull",
     "Author": "HuntPull",
-    "Punchline": "焦点怪物开战时，用中文播报「已开怪」。",
-    "Description": "把狩猎怪设为焦点目标。怪物进入战斗或首次掉血时，插件会播报「已开怪」，同一轮战斗只提醒一次。\n在插件设置里可以调整音量和试听，语音使用 Windows 本机的简体中文语音包。",
-    "AssemblyVersion": "1.0.2.0",
+    "Punchline": "焦点怪物开战时，播报你设置的提示词。",
+    "Description": "把狩猎怪设为焦点目标。怪物进入战斗或首次掉血时，插件会播报自定义提示词，同一轮战斗只提醒一次。\n在插件设置里可以选择 Windows 语音或 EdgeTTS.Dalamud，调整音量并试听。",
+    "AssemblyVersion": "1.0.3.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Tags": [
@@ -32,8 +32,9 @@
       "TTS"
     ],
     "RepoUrl": "https://github.com/Yizzzzzzzzz/DalamudPlugins",
-    "DownloadLinkInstall": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/huntpull-v1.0.2.0/HuntPull.zip",
-    "DownloadLinkUpdate": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/huntpull-v1.0.2.0/HuntPull.zip"
+    "DownloadLinkInstall": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/huntpull-v1.0.3.0/HuntPull.zip",
+    "DownloadLinkUpdate": "https://github.com/Yizzzzzzzzz/DalamudPlugins/releases/download/huntpull-v1.0.3.0/HuntPull.zip",
+    "Changelog": "支持自定义开怪提示词和试听。新增 EdgeTTS.Dalamud 播报选项，接口不可用时回退到 Windows 语音。"
   },
   {
     "Name": "TodoList",
